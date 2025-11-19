@@ -1,0 +1,500 @@
+   60  make week2
+   61  bin/test-se -w 2
+   62  git status
+   63  make week1
+   64  bin/test-hw
+   65  git status
+   66  git add .
+   67  git commit -m "week2 done"
+   68  git status
+   69  git push
+   70  make week2
+   71  bin/test-se -w 2
+   72  git status
+   73  git add .
+   74  git commit -m "week2 done"
+   75  git push
+   76  make week3
+   77  bin/test-se -h
+   78  bin/test-se -w 3
+   79  make week3
+   80  bin/test-se -w 3
+   81  make week3
+   82  bin/test-se -w 3
+   83  ./bin/se -p -v 2 tests/week3/basic_1.o | head -100
+   84  make clean
+   85  make week3
+   86  make all
+   87  make week3
+   88  bin/test-se -w 3
+   89  make week3
+   90  make all
+   91  bin/test-se -w 3\
+   92  bin/test-se -w 3
+   93  make week3
+   94  make all
+   95  make all
+   96  make week3
+   97  bin/test-se -w 3
+   98  bin/test-se -v 3
+   99  bin/test-se -h 3
+  100  bin/test-se -v 0
+  101  bin/test-se -wv 3
+  102  bin/test-se -w 3 -v
+  103  ./bin/se -p -v 2 tests/week3/basic_1.o
+  104  ./bin/se 
+  105  cleaer
+  106  clear
+  107  make all
+  108  make week3
+  109  make clean
+  110  make all
+  111  make week3
+  112  make all
+  113  bin/test-se -w 3
+  114  bin/test-se -w 2
+  115  make all
+  116  bin/test-se -w 2
+  117  make clean
+  118  make test2
+  119  make week3
+  120  bin/test-se -w 3
+  121  make week3
+  122  bin/test-se -w 3
+  123  make week3
+  124  make week3
+  125  make week3
+  126  make week3
+  127  bin/test-se -w 3
+  128  make week3
+  129  bin/test-se -w 3
+  130  make week3
+  131  bin/test-se -w 3
+  132  make week3
+  133  bin/test-se -w 3
+  134  make week3
+  135  bin/test-se -w 3
+  136  make week3
+  137  make week3
+  138  bin/test-se -w 3
+  139  make week3
+  140  bin/test-se -w 3
+  141  make week3
+  142  make week3
+  143  bin/test-se -w 3
+  144  make week3
+  145  bin/test-se -w 3
+  146  make all
+  147  bin/test-se -w 3
+  148  make week3
+  149  bin/test-se -w 3
+  150  make clean
+  151  make week3
+  152  bin/test-se -w 3
+  153  bin/test-se -v 3
+  154  make week2
+  155  bin/test-se -v 3
+  156  bin/test-se -v 3
+  157  bin/test-se -w 3
+  158  make clean
+  159  make week3
+  160  bin/test-se -w 3
+  161  gdb bin/se
+  162  ./bin/test-se -w 3 | grep "FAIL"
+  163  ./bin/test-se -w 3
+  164  ./bin/test-se -w 3
+  165  ./bin/test-se -w
+  166  ./bin/test-se -v
+  167  ./bin/test-se -v 1
+  168  ./bin/test-se -w 3 -v 1
+  169  cat testcases/exceptions/hazard/bad_mem_1.od | grep "400150\|40015c"
+  170  make week3
+  171  ./bin/test-se -w 3 -v 1
+  172  bin/se-ref-wk3 -i testcases/alu/hazard/cmp -v -l 5
+  173  bin/se -i testcases/alu/hazard/cmp -v -l 5
+  174  make week3
+  175  ./bin/test-se -w 3 -v 1
+  176  bin/se -i testcases/exceptions/hazard/bad_insn_1 -v -l 5
+  177  bin/se-ref-wk3 -i testcases/exceptions/hazard/bad_insn_1 -v -l 5
+  178  make week3
+  179  ./bin/test-se -w 3 -v 1
+  180  bin/se-ref-wk3 -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  181  bin/se -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  182  make week3
+  183  ./bin/test-se -w 3 -v 1
+  184  make week3
+  185  ./bin/test-se -w 3 -v 1
+  186  make week3
+  187  ./bin/test-se -w 3 -v 1
+  188  bin/se -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  189  bin/se-ref-wk3 -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  190  make week3
+  191  ./bin/test-se -w 3 -v 1
+  192  bin/se-ref-wk3 -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  193  bin/se -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  194  make week3
+  195  ./bin/test-se -w 3 -v 1
+  196  make week3
+  197  ./bin/test-se -w 3 -v 1
+  198  make week3
+  199  ./bin/test-se -w 3 -v 1
+  200  make week3
+  201  ./bin/test-se -w 3 -v 1
+  202  bin/se-ref-wk3 -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  203  bin/se -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  204  make week3
+  205  ./bin/test-se -w 3 -v 1
+  206  bin/se -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  207  bin/se-ref-wk3 -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  208  make week3
+  209  ./bin/test-se -w 3 -v 1
+  210  bin/se-ref-wk3 -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  211  bin/se -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  212  make week3
+  213  make week3
+  214  ./bin/test-se -w 3 -v 1
+  215  ./bin/test-se -w 3 -v 1
+  216  make week3
+  217  bin/se -i testcases/exceptions/hazard/bad_mem_1 -v -l 5
+  218  ./bin/test-se -w 3 -v 1
+  219  ls
+  220  git clone git@github.com:emilianorios2024/round2practice.git
+  221  git clone git@github.com:emilianorios2024/round2practice.git
+  222  ls
+  223  git clone git@github.com:emilianorios2024/round2practice.git
+  224  ssh-keygen -t ed25519
+  225  ssh-keygen -t ed25519
+  226  cat /u/emiliano/.ssh/id_ed25519.pub
+  227  git clone git@github.com:emilianorios2024/round2practice.git
+  228  eval `ssh-agent -s`
+  229  git clone git@github.com:emilianorios2024/round2practice.git
+  230  git clone git@github.com:emilianorios2024/round2practice.git
+  231  git clone git@github.com:emilianorios2024/round2practice.git
+  232  git clone git@github.com:emilianorios2024/round2practice.git
+  233  ls
+  234  git clone git@github.com:emilianorios2024/bruh4.git
+  235  git clone git@github.com:emilianorios2024/random.git
+  236  ls
+  237  cd random/
+  238  ls
+  239  cd f2025e2-d-master/
+  240  ls
+  241  make subway
+  242  make cheba
+  243  chmod +x ref_sb
+  244  make cheba
+  245  ./bin/sb
+  246  ./bin/sb -i testcases/catdel.trace
+  247  gdb bin/sb
+  248  make snarfs
+  249  make potbelly
+  250  gdb bin/sb
+  251  make snarfs
+  252  make subway
+  253  ./bin/sb -i testcases/catdel.trace
+  254  make snarfs
+  255  make potbelly
+  256  gdb bin/sb
+  257  gdb bin/sb
+  258  make snarfs
+  259  make subway
+  260  ./bin/sb -i testcases/catdel.trace
+  261  make snarfs
+  262  make subway
+  263  ./bin/sb -i testcases/catdel.trace
+  264  make snarfs
+  265  make subway
+  266  ./bin/sb -i testcases/catdel.trace
+  267  make snarfs
+  268  make potbelly
+  269  gdb bin/sb
+  270  gdb bin/sb
+  271  make snarfs
+  272  make subway
+  273  ./bin/sb -i testcases/catdel.trace
+  274  make snarfs
+  275  make potbelly
+  276  gdb bin/sb
+  277  make snarfs
+  278  make subway
+  279  make snarfs
+  280  make subway
+  281  ./bin/sb -i testcases/catdel.trace
+  282  make snarfs
+  283  make subway
+  284  ./bin/sb -i testcases/catdel.trace
+  285  make snarfs
+  286  make subway
+  287  ./bin/sb -i testcases/catdel.trace
+  288  make subway
+  289  make snarfs
+  290  make subway
+  291  ./bin/sb -i testcases/catdel.trace
+  292  make cheba
+  293  make subway
+  294  ./bin/sb -i testcases/catdel.trace
+  295  make snarfs
+  296  make subway
+  297  ./bin/sb -i testcases/catdel.trace
+  298  make snarfs
+  299  make subway
+  300  ./bin/sb -i testcases/catdel.trace
+  301  make snarfs
+  302  make subway
+  303  ./bin/sb -i testcases/catdel.trace
+  304  make snarfs
+  305  make subway
+  306  ./bin/sb -i testcases/catdel.trace
+  307  make snarfs
+  308  make potbelly
+  309  gdb bin/sb
+  310  make snarfs
+  311  make subway
+  312  ./bin/sb -i testcases/catdel.trace
+  313  make cheba
+  314  make potbelly
+  315  make snarfs
+  316  ./bin/sb -i testcases/catdel.trace
+  317  make subway
+  318  ./bin/sb -i testcases/catdel.trace
+  319  make cheba
+  320  make snarfs
+  321  make potbelly
+  322  gdb bin/sb
+  323  make snarfs
+  324  make subway
+  325  ./bin/sb -i testcases/catdel.trace
+  326  make snarfs
+  327  make subway
+  328  ./bin/sb -i testcases/catdel.trace
+  329  make snarfs
+  330  ./bin/sb -i testcases/catdel.trace
+  331  ./bin/sb -i testcases/catdel.trace
+  332  make subway
+  333  ./bin/sb -i testcases/catdel.trace
+  334  history > shell_logs.txt
+  335  git status
+  336  git add .
+  337  git commit -m "done"
+  338  git push
+  339  git clone git@github.com:emilianorios2024/e.git
+  340  ls
+  341  make subway
+  342  ./bin/sb 
+  343  ./bin/sb -i testcases/catdel.trace 
+  344  make subway
+  345  makecheba
+  346  make cheab
+  347  make cheba
+  348  chmod +x ref_sb
+  349  make cheba
+  350  ./bin/sb -i testcases/catdel.trace 
+  351  gdb bin/sb
+  352  make snarfs
+  353  make potbelly
+  354  gdb bin/sb
+  355  make snarfs
+  356  make subway
+  357  ./bin/sb -i testcases/catdel.trace 
+  358  make cheba
+  359  make snarfs
+  360  make subway
+  361  make snarfs
+  362  make potbelly
+  363  gdb bin/sb
+  364  ./bin/sb -i testcases/catdel.trace 
+  365  gdb bin/sb
+  366  make snarfs
+  367  make subway
+  368  ./bin/sb -i testcases/catdel.trace 
+  369  make subway
+  370  ./bin/sb -i testcases/catdel.trace 
+  371  make cheba
+  372  history > shell_logs.txt
+  373  git add .
+  374  git commit -m "done"
+  375  git pushg
+  376  git push
+  377  git clone git@github.com:emilianorios2024/f.git
+  378  make subway
+  379  make cheba
+  380  chmod +x ref_sb
+  381  make cheba
+  382  make snarfs
+  383  make potbelly
+  384  make snarfs
+  385  make subway
+  386  ./bin/se -i testcases/catdel.trace 
+  387  ./bin/sb -i testcases/catdel.trace 
+  388  make snarfs
+  389  make potbelly
+  390  gdb bin/sb
+  391  make snarfs
+  392  make subway
+  393  ./bin/sb -i testcases/catdel.trace 
+  394  make cheab
+  395  make cheba
+  396  history > shell_logs.txt
+  397  git add .
+  398  git commit -m "done"
+  399  git push
+  400  git clone git@github.com:emilianorios2024/a.git
+  401  make trex
+  402  make stego
+  403  chmod +x ref_order
+  404  make stego
+  405  ./bin/orderlogs
+  406  ./bin/orderlogs -f testcases/all_new
+  407  make spinosaurus
+  408  make trike
+  409  gdb bin/orderlogs
+  410  make trex
+  411  ./bin/orderlogs -f testcases/all_new
+  412  make stego
+  413  ./bin/orderlogs -f testcases/single_new
+  414  ./bin/orderlogs -f testcases/all_old
+  415  make spinosaurus
+  416  make trike
+  417  gdb bin/orderlogs
+  418  make spinosaurus
+  419  make trex
+  420  make stego
+  421  make trex
+  422  make stego
+  423  ./bin/orderlogs -f testcases/all_old
+  424  gdb bin/orderlogs
+  425  make spinosaurus
+  426  make trike
+  427  gdb bin/orderlogs
+  428  make spinosaurus
+  429  make trex
+  430  ./bin/orderlogs -f testcases/all_old
+  431  make stego
+  432  history > shell_logs.txt
+  433  git add .
+  434  git commit -m 'done"
+  435  git commit -m 'done"
+  436  git commit -m
+  437  git commit -m "done"
+  438  git push
+  439  git clone git@github.com:emilianorios2024/b.git
+  440  make trex
+  441  make stego
+  442  chmod +x ref_order
+  443  make stego
+  444  bin/orderlogs 
+  445  bin/orderlogs -f testcases/all_new 
+  446  make spinosaurus
+  447  make trike
+  448  gdb bin/orderlogs
+  449  make spinosaurus
+  450  make trex
+  451  make trex
+  452  bin/orderlogs -f testcases/all_new 
+  453  make spinosaurus
+  454  make trike
+  455  gdb bin/orderlogs
+  456  make spinosaurus
+  457  make trex
+  458  bin/orderlogs -f testcases/all_new 
+  459  make spinosaurus
+  460  make trike
+  461  gdb bin/orderlogs
+  462  make spinosaurus
+  463  make trex
+  464  bin/orderlogs -f testcases/all_new 
+  465  make stego
+  466  history > shell_logs.txt
+  467  git add .
+  468  git commit -m "done"
+  469  git push
+  470  git clone git@github.com:emilianorios2024/c.git
+  471  make trex
+  472  make stego
+  473  chmod +x ref_order
+  474  make stego
+  475  make spinosaurus
+  476  make trike
+  477  make spinosaurus
+  478  make trex
+  479  bin/orderlogs
+  480  bin/orderlogs -f testcases/all_new
+  481  make spinosaurus
+  482  make trike
+  483  gdb bin/orderlogs
+  484  make spinosaurus
+  485  make trex
+  486  bin/orderlogs -f testcases/all_new
+  487  make spinosaurus
+  488  make trike
+  489  gdb bin/orderlogs
+  490  make spinosaurus
+  491  make trex
+  492  bin/orderlogs -f testcases/all_new
+  493  make stego
+  494  history > shell_logs.txt
+  495  git add . 
+  496  git commit -m "done"
+  497  git push
+  498  git clone git@github.com:emilianorios2024/aa.git
+  499  ls
+  500  make
+  501  ./mini_ci
+  502  make check
+  503  chmod +x mini_ci_reference
+  504  make check
+  505  ./mini_ci testcases/err_ops.s
+  506  make clean
+  507  make debug
+  508  gdb mini_ci
+  509  make clean
+  510  make 
+  511  ./mini_ci testcases/err_ops.s
+  512  make clean
+  513  make
+  514  make
+  515  make clean
+  516  make
+  517  make debug
+  518  make debug
+  519  make
+  520  make debug
+  521  gdb mini_ci
+  522  make
+  523  make clean
+  524  make
+  525  ./mini_ci testcases/err_ops.s
+  526  make check
+  527  make clean
+  528  make 
+  529  ./mini_ci testcases/err_ops.s
+  530  make check
+  531  ./mini_ci testcases/err_ops2.s
+  532  make clean
+  533  make debug
+  534  gdb mini_ci
+  535  make clean
+  536  make 
+  537  ./mini_ci testcases/err_ops2.s
+  538  make check
+  539  ./mini_ci testcases/multi_op.s
+  540  make debu
+  541  make debug
+  542  make clean
+  543  make debug
+  544  gdb mini_ci
+  545  make clean
+  546  make
+  547  ./mini_ci testcases/multi_op.s
+  548  make clean
+  549  make
+  550  make check
+  551  make 
+  552  make check
+  553  make clean
+  554  make
+  555  make check
+  556  make
+  557  make check
+  558  git history > shell_logs.txt
+  559  history > shell_logs.txt

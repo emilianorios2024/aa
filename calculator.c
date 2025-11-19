@@ -9,11 +9,15 @@ int calculate_result(struct Reader *reader) {
         reader->token->next = head;
         head = reader->token;
         if (head->tok_type != TOK_NUM) {
+              if (head->next && head->next->next) {
             // this is an operation:
             struct Token *op = head;
             struct Token *val_a = head->next;
             struct Token *val_b = head->next->next;
-
+            if (!val_a || !val_b) {
+        reader->had_error = true;
+        return -1;
+            }
             struct Token *new_token = malloc(sizeof(struct Token));
             if (!new_token) {
                 reader->had_error = true;
@@ -21,7 +25,7 @@ int calculate_result(struct Reader *reader) {
             }
             switch (op->tok_type) {
                 case TOK_ADD:
-                    new_token->val = val_a->val + val_b->val;
+                        new_token->val = val_a->val + val_b->val:
                     break;
                 case TOK_DIV:
                     if (val_a->val != 0)
@@ -40,13 +44,16 @@ int calculate_result(struct Reader *reader) {
                 default:
                     return -1;
             }
+            
             new_token->next = val_b->next;
+            
             new_token->tok_type = TOK_NUM;
             free(val_a);
             free(val_b);
             free(op);
             head = new_token;
         }
+    }
         advance(reader);
     }
     if (head != NULL && !head->next) {
